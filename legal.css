@@ -1,0 +1,7 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #111013; color: #d8d6de; font: 16px/1.65 system-ui, sans-serif; }
+main { max-width: 68ch; margin: 0 auto; padding: 56px 24px 96px; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 24px 0 4px; color: #f2f0f5; }
+h2 { font-size: 1.15rem; margin: 40px 0 8px; color: #f2f0f5; }
+a { color: #f2f0f5; }
+.data { color: #908e98; margin: 0; }
